@@ -1,24 +1,4 @@
 /* Highlight the active page in the sidebar */
 .sidebar .nav__list .nav__items li a span.active {
-/* font-weight: bold; */
-  color: #007acc; /* Adjust to match your theme */
-/*  border-left: 3px solid #007acc;
-  padding-left: 8px; */
-}
-
-.nav__items a[href*="amzn.to"],
-.nav__items a[href$="websiteguide2025.pdf"] {
-  display: inline-block;
-  margin-top: 1em;
-  background-color: #007acc;
-  color: #fff;
-  font-weight: bold;
-  padding: 0.4em 0.8em;
-  border-radius: 4px;
-  text-decoration: none;
-}
-
-.nav__items a[href*="amzn.to"]:hover,
-.nav__items a[href$="websiteguide2025.pdf"]:hover {
-  background-color: #005f99;
+  color: #007acc;
 }

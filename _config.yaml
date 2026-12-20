@@ -1,6 +1,7 @@
-remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+remote_theme: "davorg/minimal-improvements@v0.6.1"
 
 plugins:
+  - jekyll-remote-theme
   - jekyll-include-cache
   - jekyll-sitemap
 
@@ -51,6 +52,12 @@ header:
 
 atom_feed:
   hide: true
+
+copyright: "Magnum Solutions Ltd. All rights reserved"
+footer:
+  notice:
+    format: markdown
+    content: "Ask us to evaluate your web site - [hello@davecross.co.uk](mailto:hello@davecross.co.uk)"
 
 defaults:
   - scope:

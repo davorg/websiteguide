@@ -6,7 +6,7 @@ side:
   - title: "Buy the book (GBP 9.99)"
     url: "https://davecross.co.uk/whattoask"
   - title: "Get the workbook"
-    url: "/workbook"
+    url: "/workbook/"
   - title: "Home"
     url: "/"
   - title: "Introduction"
