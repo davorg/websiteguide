@@ -1,4 +1,4 @@
-remote_theme: "davorg/minimal-improvements@v0.6.2"
+remote_theme: "davorg/minimal-improvements@v1.0.0"
 
 plugins:
   - jekyll-remote-theme
@@ -12,7 +12,7 @@ exclude:
 title: What to Ask Your Website Company
 description: "Getting a website that actually works for your business - A guide for small businesses looking to build or improve their website."
 
-minimal_mistakes_skin: "default"
+minimal_improvements_skin: "default"
 
 analytics:
   provider: "google-gtag"
