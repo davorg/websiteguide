@@ -8,7 +8,8 @@ This is the source for Dave Cross’s [small-business website guide](https://web
 | --- | --- |
 | `index.md` and `*/index.md` | The landing page and individual routes. For example, `goals/index.md` becomes `/goals/`. Introduction, goals and SEO are full articles. Eight chapters are previews with a shared call to action. |
 | `_data/navigation.yml` | The masthead link to Dave’s main site and the ordered sidebar. Use the exact page permalink, including its trailing slash, for current-page highlighting. The homepage chapter list and in-article “Coming Up Next” links are maintained separately in Markdown. |
-| `_config.yaml` and `CNAME` | Site metadata, Google Analytics, sitemap generation, the custom domain, and the [Minimal Improvements remote theme](https://github.com/davorg/minimal-improvements/releases/tag/v0.6.2). The page defaults select the theme’s `single` layout and the `side` sidebar. The footer contact message and copyright are configured here. |
+| `_config.yaml` and `CNAME` | Site metadata, Google Analytics, sitemap generation, the custom domain, and the [Minimal Improvements remote theme](https://github.com/davorg/minimal-improvements/releases/tag/v1.0.0). The page defaults select the theme’s `single` layout and the `side` sidebar. The footer contact message and copyright are configured here. |
+| `_sass/minimal-improvements/_custom.scss` | Site-specific sidebar button styles, imported after the theme through its Sass hook. The book and workbook links use their stable destinations; the shared navigation include and main stylesheet remain supplied by the theme. |
 | `_includes/paywall.html` | Sales and subscription copy embedded in preview chapters. The include contains Markdown and Kramdown attributes and is rendered as part of the chapter. |
 | `assets/images/` | Tracked WebP illustrations. Chapter pages use `header.og_image` for both the opening illustration and the theme’s social metadata. |
 
@@ -18,6 +19,7 @@ The theme supplies the sidebar markup, stylesheet, head metadata, and Google Ana
 
 - For a chapter change, edit the Markdown and preview its rendered headings, lists, images, and calls to action. When adding or moving a chapter, update the homepage list, sidebar, and affected next-chapter links together.
 - The book and newsletter links use `https://davecross.co.uk/whattoask` and `https://davecross.co.uk/newsletter`. To change the destination behind either vanity URL, use the main site's redirect configuration. If the book price changes, check the sidebar, preview include, and workbook download page.
+- The book and workbook sidebar links are styled as buttons. If their navigation URLs change, update the matching selectors in `_sass/minimal-improvements/_custom.scss`. The workbook selector also matches a prefixed `baseurl`. Retain the theme's current-page indicator and mobile menu behaviour.
 - The workbook signup page is `/workbook/`. It sends readers to Substack, where the welcome email supplies the download link. Keep `/wbook-download/` and `/assets/whattoask-workbook.pdf` stable for existing subscribers. The site serves both as public static files. The older guide PDF is also still served from `/assets/pdf/websiteguide2025.pdf`. Both PDFs are committed exports. The repository has no editable source or generation script for either PDF.
 - The sanity check page uses a `mailto:` link. It has no booking or payment flow in this repository.
 

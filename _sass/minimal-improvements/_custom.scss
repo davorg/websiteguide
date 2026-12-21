@@ -1,0 +1,38 @@
+// These calls to action use stable destinations, independent of their labels
+// or position in the sidebar. Keep the shared navigation template.
+.sidebar .nav__list .nav__items > li > a[href="https://davecross.co.uk/whattoask"],
+.sidebar .nav__list .nav__items > li > a[href$="/workbook/"] {
+  display: block;
+  box-sizing: border-box;
+  margin-block: 0.75em;
+  margin-inline: 0;
+  padding: 0.5em 0.75em;
+  border-radius: 4px;
+  background-color: #007acc;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+
+  &:visited {
+    color: #fff;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background-color: #005f99;
+    color: #fff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #005f99;
+    outline-offset: 3px;
+  }
+
+  > .nav__sub-title {
+    margin: 0;
+    padding: 0;
+    border-bottom: 0;
+    color: inherit;
+  }
+}
